@@ -7,4 +7,4 @@ Welcome to the Assignment-1 wiki!
 # pybot
 ![](https://user-images.githubusercontent.com/70577272/109334801-c5439b80-7893-11eb-9d3f-b7b9ab7aa1d3.JPG)
 # ผล
-https://user-images.githubusercontent.com/70577272/109352892-1f515a80-78ae-11eb-84ae-fe7bd68d77fd.JPG
+![](https://user-images.githubusercontent.com/70577272/109352892-1f515a80-78ae-11eb-84ae-fe7bd68d77fd.JPG)
