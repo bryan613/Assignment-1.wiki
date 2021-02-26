@@ -1,0 +1,5 @@
+Welcome to the Assignment-1 wiki!
+![](https://user-images.githubusercontent.com/70577272/109334597-81e92d00-7893-11eb-8a01-7c505564f8f5.JPG)
+![](https://user-images.githubusercontent.com/70577272/109334678-9cbba180-7893-11eb-9cd8-c8a1ad27c8f3.JPG)
+![](https://user-images.githubusercontent.com/70577272/109334731-b230cb80-7893-11eb-958c-e42d81ef14bf.JPG)
+![](https://user-images.githubusercontent.com/70577272/109334801-c5439b80-7893-11eb-9d3f-b7b9ab7aa1d3.JPG)
